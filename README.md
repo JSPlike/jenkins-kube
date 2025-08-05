@@ -47,7 +47,8 @@ k8s-jenkins/
 │ ├── local/
 │ │ ├── kustomization.yaml
 │ │ └── jenkins-storage.yaml
-│ ├── dev/ │ │ ├── kustomization.yaml
+│ ├── dev/
+│ │ ├── kustomization.yaml
 │ │ └── jenkins-storage.yaml
 │ └── prod/
 │ ├── kustomization.yaml
@@ -60,7 +61,19 @@ k8s-jenkins/
 └── README.md
 ```
 
+## 배포 명령어
 
+```
+kubectl apply -k ./base
+
+kubectl apply -k ./environments/local
+```
+
+## 서비스 상태확인
+
+```
+minikube service list
+```
 
 
 
