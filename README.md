@@ -41,9 +41,11 @@ minikube start --driver=docker --memory=4096 --cpus=2
 
 ## 📁 프로젝트 구조
 
+```text
+k8s-jenkins/
+├── environments/ │ ├── local/ │ │ ├── kustomization.yaml │ │ └── jenkins-storage.yaml │ ├── dev/ │ │ ├── kustomization.yaml │ │ └── jenkins-storage.yaml │ └── prod/ │ ├── kustomization.yaml │ └── jenkins-storage.yaml ├── base/ │ ├── jenkins-deployment.yaml │ ├── jenkins-service.yaml │ ├── jenkins-rbac.yaml │ └── kustomization.yaml └── README.md
 ```
-k8s-jenkins/ ├── environments/ │ ├── local/ │ │ ├── kustomization.yaml │ │ └── jenkins-storage.yaml │ ├── dev/ │ │ ├── kustomization.yaml │ │ └── jenkins-storage.yaml │ └── prod/ │ ├── kustomization.yaml │ └── jenkins-storage.yaml ├── base/ │ ├── jenkins-deployment.yaml │ ├── jenkins-service.yaml │ ├── jenkins-rbac.yaml │ └── kustomization.yaml └── README.md
-```
+
 
 
 
