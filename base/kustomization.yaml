@@ -1,0 +1,13 @@
+# base/kustomization.yaml
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+- jenkins-namespace.yaml
+- jenkins-rbac.yaml
+- jenkins-deployment.yaml
+- jenkins-service.yaml
+
+commonLabels:
+  app: jenkins
+  managed-by: kustomize
